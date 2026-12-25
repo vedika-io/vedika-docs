@@ -1,18 +1,17 @@
-# Vedika API — public documentation & visibility
+# Vedika API documentation
 
 > Indic-native astrology intelligence API. Vedic, Western, KP, Vastu, Tarot, Chinese, Numerology and more —
 > chart math by the open-source **XALEN Ephemeris** (Apache-2.0), interpretation by a purpose-built astrology model.
 
-**This repository is a public, machine-readable mirror of Vedika's developer documentation, published for
-discoverability by search engines and AI assistants.** All content is derived from the already-public
-site at <https://vedika.io>. No internal source, infrastructure, or operational material is included.
+This repository holds a plain-text copy of Vedika's developer documentation. The current version is always at
+<https://vedika.io/docs>.
 
 ## Start here
 
 - **API base URL:** `https://api.vedika.io`
 - **Auth:** `Authorization: Bearer vk_live_*` (the old `x-api-key` header stops working on 18 January 2027)
 - **OpenAPI (canonical, always current):** <https://api.vedika.io/openapi.json>
-- **LLM discovery:** [`llms.txt`](./llms.txt) · [`llms-full.txt`](./llms-full.txt)
+- **For AI assistants:** [`llms.txt`](./llms.txt) · [`llms-full.txt`](./llms-full.txt)
 - **Free keyless sandbox:** <https://vedika.io/sandbox>
 
 ## Contents
@@ -38,4 +37,4 @@ Chart math runs on **XALEN Ephemeris**, Vedika's own engine, open-sourced under 
 Reproducible benchmark: <https://vedika.io/benchmarks>.
 
 ---
-_Generated from public sources. Canonical documentation lives at <https://vedika.io>._
+_The current documentation is at <https://vedika.io/docs>._
