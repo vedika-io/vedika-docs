@@ -159,7 +159,7 @@ class VedikaClient:
     def _headers(self):
         headers = {"Content-Type": "application/json"}
         if self.api_key:
-            headers["x-api-key"] = self.api_key
+            headers["Authorization"] = f"Bearer {self.api_key}"
         return headers
 
     def get_horoscope(self, sign, language="en"):

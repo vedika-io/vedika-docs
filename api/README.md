@@ -5,7 +5,7 @@ canonical: https://vedika.io/docs
 
 # Vedika API Reference
 
-Base URL: `https://api.vedika.io` · Auth: `x-api-key: vk_live_*` · Machine-readable spec (canonical, always current):
+Base URL: `https://api.vedika.io` · Auth: `Authorization: Bearer vk_live_*` · Machine-readable spec (canonical, always current):
 
 - OpenAPI: <https://api.vedika.io/openapi.json>
 - Full machine-readable spec: <https://vedika.io/openapi.generated.json>

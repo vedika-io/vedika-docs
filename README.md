@@ -10,7 +10,7 @@ site at <https://vedika.io>. No internal source, infrastructure, or operational 
 ## Start here
 
 - **API base URL:** `https://api.vedika.io`
-- **Auth:** `x-api-key: vk_live_*`
+- **Auth:** `Authorization: Bearer vk_live_*` (the old `x-api-key` header stops working on 18 January 2027)
 - **OpenAPI (canonical, always current):** <https://api.vedika.io/openapi.json>
 - **LLM discovery:** [`llms.txt`](./llms.txt) · [`llms-full.txt`](./llms-full.txt)
 - **Free keyless sandbox:** <https://vedika.io/sandbox>
